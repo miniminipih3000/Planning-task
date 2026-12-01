@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Планирование задач", "Планирование задач\Планирование задач.csproj", "{F22546BF-70B6-43B9-BEC3-FC800EDF97AD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F22546BF-70B6-43B9-BEC3-FC800EDF97AD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F22546BF-70B6-43B9-BEC3-FC800EDF97AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F22546BF-70B6-43B9-BEC3-FC800EDF97AD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F22546BF-70B6-43B9-BEC3-FC800EDF97AD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {185E9676-5CB4-4B49-AB1B-449EC2976B17}
+	EndGlobalSection
+EndGlobal
